@@ -46,11 +46,11 @@ The baseline model achieved 87.21% accuracy on the test dataset after five epoch
 
 Although it performed well overall, inspecting individual predictions revealed that the model could make incorrect predictions with high confidence.
 
-One example was an ankle boot incorrectly classified as a sneaker with 95.98% confidence.
+One example was an image labelled as an ankle boot in the dataset, which the model classified as a sneaker with 95.98% confidence.
 
 ![Confident misclassification](confident_misclassification.png)
 
-This demonstrates that high prediction confidence does not necessarily guarantee correctness.
+Interestingly, the image also resembles a high-top sneaker to me, highlighting the ambiguity of certain classifications at such a low resolution. Although the prediction differs from the dataset label, it is not necessarily unreasonable. This example highlights the importance of considering dataset labels and input ambiguity when evaluating model behaviour.
 
 ## Experiment 2: Robustness Under Gaussian Noise
 
